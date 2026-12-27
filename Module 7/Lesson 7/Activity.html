@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Interactive Greeting
+        </title>
+    </head>
+    <body>
+        <h2>Greeting machine</h2>
+        <input id="nameInput" type="text" placeholder="Enter your name">
+        <button id="greeting">Say Hello</button>
+        <h2 id="greeting_msg"></h2>
+
+        <script>
+            let nameInput = document.getElementById("nameInput");
+             let greetBtn = document.getElementById("greeting");
+              let greet_msg = document.getElementById("greeting_msg");
+
+            greetBtn.addEventListener("click", function (){
+                let name = nameInput.value 
+                greeting_msg.textContent = `Hello, ${name}! Welcome to JavaScript.`;
+            }
+        )
+        </script>
+    </body>
+</html>
