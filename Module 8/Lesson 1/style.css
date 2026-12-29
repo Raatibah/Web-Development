@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: whitesmoke;
+    padding: 40px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.greeting {
+    padding: 12px;
+    margin: 8px 0;
+    background-color: aliceblue;
+    border-radius: 8px;
+}
+
