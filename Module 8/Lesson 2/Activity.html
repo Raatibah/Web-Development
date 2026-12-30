@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Filter the Scores</title>
+        <style>
+            body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .box {
+            padding: 18px;
+            margin-top: 15px;
+            background: #f1f5f9;
+            border-radius: 10px;
+        }
+
+        .score {
+            display: inline-block;
+            padding: 8px 12px;
+            margin: 5px;
+            background: #dbeafe;
+            border-radius: 8px;
+        }
+
+        .passed {
+            background: #dcfce7;
+        }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Score Filter</h1>
+            <div class="box">
+                <h3>All Scores</h3>
+                <div id="allscores"></div>
+            </div>
+            <div class="box">
+                <h3>Passed Scores</h3>
+                <div id="passedscores"></div>
+            </div>
+        </div>
+
+        <script>
+            let scores = [45, 72, 88, 34, 91, 67];
+
+            let allscores = document.getElementById("allscores");
+             let passedscores = document.getElementById("passedscores");
+
+             let passed = scores.filter(score => {
+                return score >=60;
+             })
+
+             allscores.innerHTML = scores.map(score => {
+                return `<span class=score>${score}</span>`;
+             }).join("")
+
+             passedscores.innerHTML = passed.map(score =>{
+                 return `<span class="score passed">${score}</span>`;
+             }).join("")
+        </script>
+    </body>
+</html>
